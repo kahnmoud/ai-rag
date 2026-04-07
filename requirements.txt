@@ -1,0 +1,13 @@
+langchain-openai
+langchain-community
+chromadb
+python-dotenv
+
+pypdf
+
+langchain
+langchain-core
+
+streamlit
+
+ragas
